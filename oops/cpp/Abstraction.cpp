@@ -88,11 +88,15 @@ int main()
 {
     Car *myCar = new SportsCar("Tata", "Harrier");
 
-    myCar->stopEngine();
+    myCar->startEngine();
     myCar->shiftGear(1);
     myCar->accelerate();
     myCar->shiftGear(2);
     myCar->accelerate();
     myCar->brake();
     myCar->stopEngine();
+
+    delete myCar;
+
+    return 0;
 };
