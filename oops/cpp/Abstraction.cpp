@@ -37,7 +37,7 @@ public:
         currentGear = 0;
     }
 
-    // Below are the abstract methods that the client doesn't need to know about
+    // Below are the abstract methods that the client doesn't need to know about (Behaviors)
     void startEngine()
     {
         isEngineOn = true;

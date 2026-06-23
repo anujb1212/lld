@@ -19,7 +19,7 @@ class SportsCar extends Car {
 
     // Constructor
     constructor(b: string, m: string) {
-        super();
+        super(); // to call parent constructor (Car), earlier we would have used call() and pass context 'this' for the parent class => call(this, ...)
         this.brand = b;
         this.model = m;
         this.isEngineOn = false;
